@@ -1,0 +1,16 @@
+2026-05-24 11:38:10 INFO  Hooks:17 - Intiliaize Browser
+2026-05-24 11:38:10 INFO  BrowserUtility:23 - Launching Chrome browser...
+2026-05-24 11:38:15 INFO  BrowserUtility:28 - Browser launched Successfully
+2026-05-24 11:38:15 INFO  BrowserUtility:43 - Opening URL: https://automationexercise.com/login
+2026-05-24 11:38:22 INFO  BrowserUtility:57 - Browser closed
+2026-05-24 11:38:22 INFO  Hooks:17 - Intiliaize Browser
+2026-05-24 11:38:22 INFO  BrowserUtility:23 - Launching Chrome browser...
+2026-05-24 11:38:23 INFO  BrowserUtility:28 - Browser launched Successfully
+2026-05-24 11:38:23 INFO  BrowserUtility:43 - Opening URL: https://automationexercise.com/login
+2026-05-24 11:38:30 INFO  HomePage:43 - TexttttAutomation
+2026-05-24 11:38:30 INFO  BrowserUtility:57 - Browser closed
+2026-05-24 11:38:30 INFO  Hooks:17 - Intiliaize Browser
+2026-05-24 11:38:30 INFO  BrowserUtility:23 - Launching Chrome browser...
+2026-05-24 11:38:32 INFO  BrowserUtility:28 - Browser launched Successfully
+2026-05-24 11:38:32 INFO  BrowserUtility:43 - Opening URL: https://automationexercise.com/login
+2026-05-24 11:38:36 INFO  BrowserUtility:57 - Browser closed

@@ -1,0 +1,440 @@
+2026-04-07 12:55:16 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-07 13:03:22 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-07 13:03:58 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-07 13:04:16 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-07 13:05:39 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-07 13:05:39 DEBUG Hooks.Hooks - Logger Debug
+2026-04-07 13:05:39 DEBUG utils.BrowserUtility - Logger Debug
+2026-04-07 13:05:39 DEBUG utils.BrowserUtility - Logger Debug
+2026-04-07 13:06:01 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-07 13:06:01 DEBUG utils.BrowserUtility - Logger Debug
+2026-04-07 13:29:48 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-07 13:29:48 DEBUG utils.BrowserUtility - Logger Debug
+2026-04-08 13:20:30 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-08 13:22:41 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-08 13:22:48 INFO  utils.BrowserUtility - Logger Debug
+2026-04-08 13:30:51 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-08 13:30:51 INFO  utils.BrowserUtility - Logger Debug
+2026-04-08 13:35:22 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-08 13:35:23 INFO  utils.BrowserUtility - Logger Debug
+2026-04-08 13:43:48 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-08 13:43:52 INFO  utils.BrowserUtility - Logger Debug
+2026-04-08 13:46:25 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-08 13:51:12 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-08 13:51:14 INFO  utils.BrowserUtility - Chrome browser launched
+2026-04-08 13:51:14 INFO  utils.BrowserUtility - Opening URL: "https://automationexercise.com"
+2026-04-08 13:53:23 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-08 13:53:26 INFO  utils.BrowserUtility - Chrome browser launched
+2026-04-08 13:53:26 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com
+2026-04-08 13:53:29 INFO  utils.BrowserUtility - Browser closed
+2026-04-09 12:58:51 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-09 12:58:58 INFO  utils.BrowserUtility - Chrome browser launched
+2026-04-09 12:58:58 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com
+2026-04-09 12:59:02 INFO  utils.BrowserUtility - Browser closed
+2026-04-09 13:03:32 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-09 13:03:34 INFO  utils.BrowserUtility - Chrome browser launched
+2026-04-09 13:03:35 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com
+2026-04-09 13:03:46 INFO  stepDefinations.LoginStep - Logn Page
+2026-04-09 13:03:46 INFO  utils.BrowserUtility - Browser closed
+2026-04-09 13:32:42 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-09 13:32:45 INFO  utils.BrowserUtility - Chrome browser launched
+2026-04-09 13:32:45 INFO  utils.BrowserUtility - Opening URL: null
+2026-04-09 13:32:45 INFO  utils.BrowserUtility - Browser closed
+2026-04-09 13:33:14 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-09 13:33:16 INFO  utils.BrowserUtility - Chrome browser launched
+2026-04-09 13:33:16 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-09 13:33:25 INFO  utils.BrowserUtility - Browser closed
+2026-04-09 13:35:51 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-09 13:35:54 INFO  utils.BrowserUtility - Chrome browser launched
+2026-04-09 13:35:54 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-09 13:35:57 INFO  utils.BrowserUtility - Browser closed
+2026-04-09 13:38:05 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-09 13:38:07 INFO  utils.BrowserUtility - Chrome browser launched
+2026-04-09 13:38:07 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-09 13:38:13 INFO  utils.BrowserUtility - Browser closed
+2026-04-09 13:38:32 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-09 13:38:34 INFO  utils.BrowserUtility - Chrome browser launched
+2026-04-09 13:38:34 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-09 13:38:38 INFO  utils.BrowserUtility - Browser closed
+2026-04-10 13:02:23 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-10 13:02:30 INFO  utils.BrowserUtility - Chrome browser launched
+2026-04-10 13:02:30 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-10 13:02:32 INFO  utils.BrowserUtility - Browser closed
+2026-04-10 13:06:47 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-10 13:06:50 INFO  utils.BrowserUtility - Chrome browser launched
+2026-04-10 13:06:50 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-10 13:06:54 INFO  utils.BrowserUtility - Browser closed
+2026-04-10 13:10:32 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-10 13:10:34 INFO  utils.BrowserUtility - Chrome browser launched
+2026-04-10 13:10:34 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-10 13:10:38 INFO  utils.BrowserUtility - Browser closed
+2026-04-10 13:33:00 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-10 13:33:03 INFO  utils.BrowserUtility - Chrome browser launched
+2026-04-10 13:33:03 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-10 13:33:07 INFO  utils.BrowserUtility - Browser closed
+2026-04-10 13:33:42 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-10 13:33:45 INFO  utils.BrowserUtility - Chrome browser launched
+2026-04-10 13:33:45 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-10 13:33:48 INFO  utils.BrowserUtility - Browser closed
+2026-04-10 13:34:39 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-10 13:34:41 INFO  utils.BrowserUtility - Chrome browser launched
+2026-04-10 13:34:41 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-10 13:34:44 INFO  utils.BrowserUtility - Browser closed
+2026-04-10 13:37:15 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-10 13:37:17 INFO  utils.BrowserUtility - Chrome browser launched
+2026-04-10 13:37:17 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-10 13:37:23 INFO  utils.BrowserUtility - Browser closed
+2026-04-11 12:39:43 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-11 12:39:49 INFO  utils.BrowserUtility - Chrome browser launched
+2026-04-11 12:39:49 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-11 12:39:53 INFO  utils.BrowserUtility - Browser closed
+2026-04-11 12:59:25 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-11 12:59:27 INFO  utils.BrowserUtility - Chrome browser launched
+2026-04-11 12:59:27 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-11 12:59:30 INFO  utils.BrowserUtility - Browser closed
+2026-04-11 13:05:44 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-11 13:05:47 INFO  utils.BrowserUtility - Chrome browser launched
+2026-04-11 13:05:47 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-11 13:05:54 INFO  utils.BrowserUtility - Browser closed
+2026-04-11 13:22:07 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-11 13:22:09 INFO  utils.BrowserUtility - Chrome browser launched
+2026-04-11 13:22:09 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-11 13:22:17 INFO  utils.BrowserUtility - Browser closed
+2026-04-11 13:23:52 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-11 13:23:54 INFO  utils.BrowserUtility - Chrome browser launched
+2026-04-11 13:23:54 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-11 13:24:00 INFO  utils.BrowserUtility - Browser closed
+2026-04-11 22:44:07 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-11 22:44:07 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-04-11 22:44:12 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-04-11 22:44:12 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-11 22:44:19 INFO  utils.BrowserUtility - Browser closed
+2026-04-11 22:44:19 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-11 22:44:19 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-04-11 22:44:20 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-04-11 22:44:20 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-11 22:44:23 INFO  utils.BrowserUtility - Browser closed
+2026-04-14 12:17:26 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-14 12:17:26 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-04-14 12:17:32 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-04-14 12:17:32 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-14 12:17:36 INFO  utils.BrowserUtility - Browser closed
+2026-04-14 12:17:37 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-14 12:17:37 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-04-14 12:17:38 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-04-14 12:17:38 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-14 12:17:41 INFO  utils.BrowserUtility - Browser closed
+2026-04-14 12:19:47 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-14 12:19:47 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-04-14 12:19:49 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-04-14 12:19:49 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-14 12:19:54 INFO  utils.BrowserUtility - Browser closed
+2026-04-14 12:19:54 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-14 12:19:54 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-04-14 12:19:55 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-04-14 12:19:55 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-14 12:19:58 INFO  utils.BrowserUtility - Browser closed
+2026-04-14 13:25:55 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-14 13:25:55 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-04-14 13:26:00 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-04-14 13:26:00 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-14 13:26:04 INFO  utils.BrowserUtility - Browser closed
+2026-04-14 13:26:04 INFO  Hooks.Hooks - Intiliaize Browser
+2026-04-14 13:26:04 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-04-14 13:26:05 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-04-14 13:26:05 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-14 13:26:10 INFO  utils.BrowserUtility - Browser closed
+2026-04-19 13:13:23 INFO  stepDefinations.Hooks - Intiliaize Browser
+2026-04-19 13:13:23 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-04-19 13:13:30 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-04-19 13:13:30 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-19 13:13:35 INFO  utils.BrowserUtility - Browser closed
+2026-04-19 13:13:35 INFO  stepDefinations.Hooks - Intiliaize Browser
+2026-04-19 13:13:35 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-04-19 13:13:37 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-04-19 13:13:37 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-19 13:13:42 INFO  utils.BrowserUtility - Browser closed
+2026-04-19 13:21:02 INFO  stepDefinations.Hooks - Intiliaize Browser
+2026-04-19 13:21:02 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-04-19 13:21:04 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-04-19 13:21:04 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-19 13:21:08 INFO  utils.BrowserUtility - Browser closed
+2026-04-19 13:21:08 INFO  stepDefinations.Hooks - Intiliaize Browser
+2026-04-19 13:21:08 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-04-19 13:21:09 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-04-19 13:21:09 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-19 13:21:15 INFO  utils.BrowserUtility - Browser closed
+2026-04-19 13:22:45 INFO  stepDefinations.Hooks - Intiliaize Browser
+2026-04-19 13:22:45 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-04-19 13:22:47 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-04-19 13:22:47 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-19 13:22:54 INFO  utils.BrowserUtility - Browser closed
+2026-04-19 13:22:54 INFO  stepDefinations.Hooks - Intiliaize Browser
+2026-04-19 13:22:54 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-04-19 13:22:55 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-04-19 13:22:55 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-04-19 13:23:00 INFO  utils.BrowserUtility - Browser closed
+2026-05-23 18:46:02 INFO  hooks.Hooks - Intiliaize Browser
+2026-05-23 18:46:02 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-23 18:46:20 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-23 18:46:20 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-23 18:46:50 INFO  utils.BrowserUtility - Browser closed
+2026-05-23 18:47:30 INFO  hooks.Hooks - Intiliaize Browser
+2026-05-23 18:47:30 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-23 18:47:32 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-23 18:47:32 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-23 18:49:36 INFO  utils.BrowserUtility - Browser closed
+2026-05-23 18:50:44 INFO  hooks.Hooks - Intiliaize Browser
+2026-05-23 18:50:44 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-23 18:50:46 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-23 18:50:46 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-23 18:50:56 INFO  utils.BrowserUtility - Browser closed
+2026-05-23 18:51:16 INFO  hooks.Hooks - Intiliaize Browser
+2026-05-23 18:51:16 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-23 18:51:18 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-23 18:51:18 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-23 18:51:29 INFO  utils.BrowserUtility - Browser closed
+2026-05-23 18:52:44 INFO  hooks.Hooks - Intiliaize Browser
+2026-05-23 18:52:44 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-23 18:52:46 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-23 18:52:46 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-23 18:52:54 INFO  utils.BrowserUtility - Browser closed
+2026-05-23 18:53:17 INFO  hooks.Hooks - Intiliaize Browser
+2026-05-23 18:53:17 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-23 18:53:19 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-23 18:53:19 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-23 18:53:33 INFO  utils.BrowserUtility - Browser closed
+2026-05-23 22:14:43 INFO  hooks.Hooks - Intiliaize Browser
+2026-05-23 22:14:43 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-23 22:14:48 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-23 22:14:48 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-23 22:15:10 INFO  utils.BrowserUtility - Browser closed
+2026-05-23 22:29:53 INFO  hooks.Hooks - Intiliaize Browser
+2026-05-23 22:29:53 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-23 22:29:56 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-23 22:29:56 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-23 22:30:37 INFO  utils.BrowserUtility - Browser closed
+2026-05-23 22:31:32 INFO  hooks.Hooks - Intiliaize Browser
+2026-05-23 22:31:32 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-23 22:31:34 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-23 22:31:34 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-23 22:31:54 INFO  utils.BrowserUtility - Browser closed
+2026-05-23 22:35:09 INFO  hooks.Hooks - Intiliaize Browser
+2026-05-23 22:35:09 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-23 22:35:12 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-23 22:35:12 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-23 22:35:30 INFO  utils.BrowserUtility - Browser closed
+2026-05-23 22:38:33 INFO  hooks.Hooks - Intiliaize Browser
+2026-05-23 22:38:33 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-23 22:38:36 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-23 22:38:36 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-23 22:38:57 INFO  utils.BrowserUtility - Browser closed
+2026-05-23 22:58:37 INFO  hooks.Hooks - Intiliaize Browser
+2026-05-23 22:58:37 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-23 22:58:40 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-23 22:58:40 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-23 22:58:48 INFO  pages.HomePage - TexttttAutomation
+2026-05-23 22:58:49 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 11:46:20 INFO  hooks.Hooks - Intiliaize Browser
+2026-05-24 11:46:20 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-24 11:46:23 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-24 11:46:23 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-24 11:46:29 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 12:13:33 INFO  hooks.Hooks - ========== Test Started ==========
+2026-05-24 12:13:33 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-24 12:13:36 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-24 12:13:36 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-24 12:13:39 INFO  hooks.Hooks - Browser Initialized Successfully
+2026-05-24 12:13:42 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 12:13:42 INFO  hooks.Hooks - Browser Closed
+2026-05-24 12:13:42 INFO  hooks.Hooks - ========== Test Finished ==========
+2026-05-24 12:32:54 INFO  hooks.Hooks - ========== Test Started ==========
+2026-05-24 12:32:54 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-24 12:32:56 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-24 12:32:56 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-24 12:33:02 INFO  hooks.Hooks - Browser Initialized Successfully
+2026-05-24 12:33:08 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 12:33:08 INFO  hooks.Hooks - Browser Closed
+2026-05-24 12:33:08 INFO  hooks.Hooks - ========== Test Finished ==========
+2026-05-24 12:42:03 INFO  hooks.Hooks - ========== Test Started ==========
+2026-05-24 12:42:03 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-24 12:42:07 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-24 12:42:07 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-24 12:42:11 INFO  hooks.Hooks - Browser Initialized Successfully
+2026-05-24 12:42:18 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 12:42:18 INFO  hooks.Hooks - Browser Closed
+2026-05-24 12:42:18 INFO  hooks.Hooks - ========== Test Finished ==========
+2026-05-24 12:43:31 INFO  hooks.Hooks - ========== Test Started ==========
+2026-05-24 12:43:31 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-24 12:43:33 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-24 12:43:33 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-24 12:43:35 INFO  hooks.Hooks - Browser Initialized Successfully
+2026-05-24 12:43:41 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 12:43:41 INFO  hooks.Hooks - Browser Closed
+2026-05-24 12:43:41 INFO  hooks.Hooks - ========== Test Finished ==========
+2026-05-24 12:43:41 INFO  hooks.Hooks - ========== Test Started ==========
+2026-05-24 12:43:41 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-24 12:43:42 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-24 12:43:42 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-24 12:43:46 INFO  hooks.Hooks - Browser Initialized Successfully
+2026-05-24 12:43:49 INFO  pages.HomePage - TexttttAutomation
+2026-05-24 12:43:50 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 12:43:50 INFO  hooks.Hooks - Browser Closed
+2026-05-24 12:43:50 INFO  hooks.Hooks - ========== Test Finished ==========
+2026-05-24 12:43:50 INFO  hooks.Hooks - ========== Test Started ==========
+2026-05-24 12:43:50 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-24 12:43:51 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-24 12:43:51 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-24 12:43:54 INFO  hooks.Hooks - Browser Initialized Successfully
+2026-05-24 12:43:59 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 12:43:59 INFO  hooks.Hooks - Browser Closed
+2026-05-24 12:43:59 INFO  hooks.Hooks - ========== Test Finished ==========
+2026-05-24 13:15:44 INFO  hooks.Hooks - ========== Test Started ==========
+2026-05-24 13:15:44 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-24 13:15:47 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-24 13:15:47 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-24 13:15:49 INFO  hooks.Hooks - Browser Initialized Successfully
+2026-05-24 13:15:53 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 13:15:53 INFO  hooks.Hooks - Browser Closed
+2026-05-24 13:15:54 INFO  hooks.Hooks - ========== Test Finished ==========
+2026-05-24 13:15:54 INFO  hooks.Hooks - ========== Test Started ==========
+2026-05-24 13:15:54 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-24 13:15:54 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-24 13:15:54 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-24 13:15:56 INFO  hooks.Hooks - Browser Initialized Successfully
+2026-05-24 13:16:00 INFO  pages.HomePage - TexttttAutomation
+2026-05-24 13:16:02 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 13:16:02 INFO  hooks.Hooks - Browser Closed
+2026-05-24 13:16:02 INFO  hooks.Hooks - ========== Test Finished ==========
+2026-05-24 13:16:02 INFO  hooks.Hooks - ========== Test Started ==========
+2026-05-24 13:16:02 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-24 13:16:04 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-24 13:16:04 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-24 13:16:07 INFO  hooks.Hooks - Browser Initialized Successfully
+2026-05-24 13:16:14 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 13:16:14 INFO  hooks.Hooks - Browser Closed
+2026-05-24 13:16:14 INFO  hooks.Hooks - ========== Test Finished ==========
+2026-05-24 13:20:29 INFO  hooks.Hooks - ========== Test Started ==========
+2026-05-24 13:20:29 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-24 13:20:32 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-24 13:20:32 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-24 13:20:38 INFO  hooks.Hooks - Browser Initialized Successfully
+2026-05-24 13:20:45 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 13:20:45 INFO  hooks.Hooks - Browser Closed
+2026-05-24 13:20:45 INFO  hooks.Hooks - ========== Test Finished ==========
+2026-05-24 13:20:45 INFO  hooks.Hooks - ========== Test Started ==========
+2026-05-24 13:20:45 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-24 13:20:47 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-24 13:20:47 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-24 13:20:49 INFO  hooks.Hooks - Browser Initialized Successfully
+2026-05-24 13:20:53 INFO  pages.HomePage - TexttttAutomation
+2026-05-24 13:20:53 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 13:20:53 INFO  hooks.Hooks - Browser Closed
+2026-05-24 13:20:53 INFO  hooks.Hooks - ========== Test Finished ==========
+2026-05-24 13:20:53 INFO  hooks.Hooks - ========== Test Started ==========
+2026-05-24 13:20:53 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-24 13:20:54 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-24 13:20:54 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-24 13:20:57 INFO  hooks.Hooks - Browser Initialized Successfully
+2026-05-24 13:21:02 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 13:21:02 INFO  hooks.Hooks - Browser Closed
+2026-05-24 13:21:02 INFO  hooks.Hooks - ========== Test Finished ==========
+2026-05-24 13:25:29 INFO  hooks.Hooks - ========== Test Started ==========
+2026-05-24 13:25:29 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-24 13:25:31 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-24 13:25:31 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-24 13:25:33 INFO  hooks.Hooks - Browser Initialized Successfully
+2026-05-24 13:25:37 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 13:25:37 INFO  hooks.Hooks - Browser Closed
+2026-05-24 13:25:37 INFO  hooks.Hooks - ========== Test Finished ==========
+2026-05-24 13:25:37 INFO  hooks.Hooks - ========== Test Started ==========
+2026-05-24 13:25:37 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-24 13:25:38 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-24 13:25:38 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-24 13:25:40 INFO  hooks.Hooks - Browser Initialized Successfully
+2026-05-24 13:25:44 INFO  pages.HomePage - TexttttAutomation
+2026-05-24 13:25:44 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 13:25:44 INFO  hooks.Hooks - Browser Closed
+2026-05-24 13:25:44 INFO  hooks.Hooks - ========== Test Finished ==========
+2026-05-24 13:25:44 INFO  hooks.Hooks - ========== Test Started ==========
+2026-05-24 13:25:44 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-24 13:25:45 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-24 13:25:45 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-24 13:25:48 INFO  hooks.Hooks - Browser Initialized Successfully
+2026-05-24 13:25:54 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 13:25:54 INFO  hooks.Hooks - Browser Closed
+2026-05-24 13:25:54 INFO  hooks.Hooks - ========== Test Finished ==========
+2026-05-24 13:33:49 INFO  hooks.Hooks - ========== Test Started ==========
+2026-05-24 13:33:49 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-24 13:33:52 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-24 13:33:52 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-24 13:33:55 INFO  hooks.Hooks - Browser Initialized Successfully
+2026-05-24 13:34:02 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 13:34:02 INFO  hooks.Hooks - Browser Closed
+2026-05-24 13:34:03 INFO  hooks.Hooks - ========== Test Finished ==========
+2026-05-24 13:34:03 INFO  hooks.Hooks - ========== Test Started ==========
+2026-05-24 13:34:03 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-24 13:34:05 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-24 13:34:05 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-24 13:34:08 INFO  hooks.Hooks - Browser Initialized Successfully
+2026-05-24 13:34:13 INFO  pages.HomePage - TexttttAutomation
+2026-05-24 13:34:13 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 13:34:13 INFO  hooks.Hooks - Browser Closed
+2026-05-24 13:34:13 INFO  hooks.Hooks - ========== Test Finished ==========
+2026-05-24 13:34:13 INFO  hooks.Hooks - ========== Test Started ==========
+2026-05-24 13:34:13 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-24 13:34:15 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-24 13:34:15 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-24 13:34:16 INFO  hooks.Hooks - Browser Initialized Successfully
+2026-05-24 13:34:25 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 13:34:25 INFO  hooks.Hooks - Browser Closed
+2026-05-24 13:34:25 INFO  hooks.Hooks - ========== Test Finished ==========
+2026-05-24 13:35:53 INFO  hooks.Hooks - ========== Test Started ==========
+2026-05-24 13:35:53 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-24 13:35:55 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-24 13:35:55 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-24 13:35:58 INFO  hooks.Hooks - Browser Initialized Successfully
+2026-05-24 13:36:04 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 13:36:04 INFO  hooks.Hooks - Browser Closed
+2026-05-24 13:36:05 INFO  hooks.Hooks - ========== Test Finished ==========
+2026-05-24 13:36:05 INFO  hooks.Hooks - ========== Test Started ==========
+2026-05-24 13:36:05 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-24 13:36:06 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-24 13:36:06 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-24 13:36:10 INFO  hooks.Hooks - Browser Initialized Successfully
+2026-05-24 13:36:22 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 13:36:22 INFO  hooks.Hooks - Browser Closed
+2026-05-24 13:36:22 INFO  hooks.Hooks - ========== Test Finished ==========
+2026-05-24 13:36:22 INFO  hooks.Hooks - ========== Test Started ==========
+2026-05-24 13:36:22 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-24 13:36:23 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-24 13:36:23 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-24 13:36:24 INFO  hooks.Hooks - Browser Initialized Successfully
+2026-05-24 13:36:31 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 13:36:31 INFO  hooks.Hooks - Browser Closed
+2026-05-24 13:36:31 INFO  hooks.Hooks - ========== Test Finished ==========
+2026-05-24 13:40:42 INFO  hooks.Hooks - ========== Test Started ==========
+2026-05-24 13:40:42 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-24 13:40:44 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-24 13:40:44 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-24 13:40:47 INFO  hooks.Hooks - Browser Initialized Successfully
+2026-05-24 13:40:54 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 13:40:54 INFO  hooks.Hooks - Browser Closed
+2026-05-24 13:40:54 INFO  hooks.Hooks - ========== Test Finished ==========
+2026-05-24 13:40:54 INFO  hooks.Hooks - ========== Test Started ==========
+2026-05-24 13:40:54 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-24 13:40:55 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-24 13:40:55 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-24 13:40:58 INFO  hooks.Hooks - Browser Initialized Successfully
+2026-05-24 13:41:02 INFO  pages.HomePage - TexttttAutomation
+2026-05-24 13:41:03 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 13:41:03 INFO  hooks.Hooks - Browser Closed
+2026-05-24 13:41:03 INFO  hooks.Hooks - ========== Test Finished ==========
+2026-05-24 13:41:03 INFO  hooks.Hooks - ========== Test Started ==========
+2026-05-24 13:41:03 INFO  utils.BrowserUtility - Launching Chrome browser...
+2026-05-24 13:41:03 INFO  utils.BrowserUtility - Browser launched Successfully
+2026-05-24 13:41:03 INFO  utils.BrowserUtility - Opening URL: https://automationexercise.com/login
+2026-05-24 13:41:06 INFO  hooks.Hooks - Browser Initialized Successfully
+2026-05-24 13:41:12 INFO  utils.BrowserUtility - Browser closed
+2026-05-24 13:41:12 INFO  hooks.Hooks - Browser Closed
+2026-05-24 13:41:12 INFO  hooks.Hooks - ========== Test Finished ==========
